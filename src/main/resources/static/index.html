@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🎬 Cinema Booking</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav class="navbar">
+    <div class="logo">🎬 AliCinema</div>
+    <div class="nav-links">
+        <a href="#">Movies</a>
+        <a href="#">Booking</a>
+        <a href="#">Admin</a>
+    </div>
+</nav>
+
+<main class="container">
+
+    <!-- ADMIN -->
+    <section class="admin">
+        <h2>Admin Panel</h2>
+
+        <div class="admin-row">
+            <input id="title" placeholder="Title">
+            <input id="genre" placeholder="Genre">
+            <input id="price" type="number" placeholder="Price">
+            <input id="poster" placeholder="Poster URL">
+            <button onclick="addFilm()" class="btn success">Add</button>
+        </div>
+
+        <div class="admin-row">
+            <input id="updateId" placeholder="Film ID">
+            <input id="updateTitle" placeholder="New Title">
+            <input id="updatePoster" placeholder="New Poster URL">
+            <button onclick="updateFilm()" class="btn primary">
+                Update Film
+            </button>
+        </div>
+
+        <div class="admin-row">
+            <input id="updatePrice" placeholder="New Price">
+            <button onclick="updatePrice()" class="btn warning">
+                Update Price
+            </button>
+        </div>
+    </section>
+
+    <!-- FILMS -->
+    <section>
+        <h2>Now Showing</h2>
+        <div id="filmsGrid" class="grid"></div>
+    </section>
+
+</main>
+
+<!-- SEAT MODAL -->
+<div id="ticketModal" class="modal hidden">
+    <div class="modal-content">
+
+        <h3 id="modalTitle"></h3>
+
+        <div class="screen">SCREEN</div>
+
+        <div class="legend">
+            <span>⬜ Free</span>
+            <span>🟨 Selected</span>
+            <span>🟥 Taken</span>
+        </div>
+
+        <div id="seats" class="seats"></div>
+
+        <div class="info">
+            Seats: <span id="selectedSeats">—</span><br>
+            Total: $<span id="totalPrice">0</span>
+        </div>
+
+        <div class="actions">
+            <button onclick="confirmBooking()" class="btn success">
+                🎟 Buy
+            </button>
+            <button onclick="closeModal()" class="btn danger">
+                Cancel
+            </button>
+        </div>
+
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

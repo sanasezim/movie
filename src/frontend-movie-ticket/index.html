@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🎬 Movie Ticket System</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🎬 Movie Ticket System</h1>
+
+    <div class="card">
+        <h2>All Films</h2>
+        <button onclick="loadFilms()" class="btn primary">Refresh</button>
+
+        <table>
+            <thead>
+            <tr>
+                <th>ID</th>
+                <th>Title</th>
+                <th>Genre</th>
+                <th>Price ($)</th>
+                <th>Actions</th>
+            </tr>
+            </thead>
+            <tbody id="filmsTable"></tbody>
+        </table>
+    </div>
+
+    <div class="card">
+        <h2>Add Film</h2>
+        <div class="form-row">
+            <input id="title" placeholder="Title">
+            <input id="genre" placeholder="Genre">
+            <input id="price" type="number" placeholder="Price">
+            <button onclick="addFilm()" class="btn success">Add</button>
+        </div>
+    </div>
+
+    <div class="card">
+        <h2>Update Price</h2>
+        <div class="form-row">
+            <input id="updateId" placeholder="Film ID">
+            <input id="updatePrice" placeholder="New price">
+            <button onclick="updatePrice()" class="btn warning">Update</button>
+        </div>
+    </div>
+</div>
+
+<script src="app.js"></script>
+</body>
+</html>

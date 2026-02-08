@@ -1,0 +1,167 @@
+body {
+    margin:0;
+    font-family:Segoe UI,sans-serif;
+    background:#0f2027;
+    color:white;
+}
+
+/* NAVBAR */
+
+.navbar {
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#111c27;
+    box-shadow:0 4px 15px rgba(0,0,0,.6);
+}
+
+.logo {
+    font-size:26px;
+    font-weight:bold;
+}
+
+.nav-links a {
+    color:white;
+    margin-left:20px;
+    text-decoration:none;
+    opacity:.8;
+}
+
+.nav-links a:hover { opacity:1 }
+
+/* LAYOUT */
+
+.container {
+    max-width:1400px;
+    margin:auto;
+    padding:25px;
+}
+
+/* ADMIN */
+
+.admin {
+    background:#1f2f3f;
+    padding:20px;
+    border-radius:15px;
+    margin-bottom:30px;
+}
+
+.admin-row {
+    display:flex;
+    gap:10px;
+    margin-bottom:10px;
+}
+
+/* GRID */
+
+.grid {
+    display:grid;
+    grid-template-columns:repeat(auto-fill,minmax(280px,1fr));
+    gap:25px;
+}
+
+/* CARD */
+
+.card {
+    background:#223344;
+    border-radius:18px;
+    overflow:hidden;
+    box-shadow:0 12px 30px rgba(0,0,0,.6);
+}
+
+.poster {
+    height:380px;
+    background-size:cover;
+    background-position:center top;
+}
+
+.card-body {
+    padding:15px;
+}
+
+.price {
+    font-size:20px;
+    color:#2ecc71;
+}
+
+/* BUTTON */
+
+.btn {
+    border:none;
+    padding:10px 16px;
+    border-radius:8px;
+    cursor:pointer;
+    margin-top:8px;
+}
+
+.primary{background:#3498db}
+.success{background:#2ecc71}
+.danger{background:#e74c3c}
+.warning{background:#f39c12}
+
+/* MODAL */
+
+.modal {
+    position:fixed;
+    inset:0;
+    background:rgba(0,0,0,.85);
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.hidden { display:none }
+
+.modal-content {
+    background:#1e2a38;
+    padding:25px;
+    border-radius:18px;
+    width:520px;
+}
+
+/* SCREEN */
+
+.screen {
+    text-align:center;
+    background:#eee;
+    color:#222;
+    margin:12px 0;
+    padding:8px;
+    border-radius:20px;
+}
+
+/* SEATS */
+
+.legend {
+    display:flex;
+    justify-content:space-around;
+    margin-bottom:10px;
+}
+
+.seats {
+    display:grid;
+    grid-template-columns:repeat(10,1fr);
+    gap:8px;
+}
+
+.seat {
+    height:30px;
+    border-radius:6px;
+    background:#666;
+    cursor:pointer;
+}
+
+.seat.selected { background:#f1c40f }
+.seat.taken { background:#c0392b; cursor:not-allowed }
+
+/* INFO */
+
+.info {
+    margin-top:12px;
+}
+
+.actions {
+    display:flex;
+    justify-content:space-between;
+}
